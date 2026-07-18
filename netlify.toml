@@ -1,0 +1,18 @@
+# Netlify static hosting for LiteConvert (Flutter Web).
+#
+# Recommended workflow:
+#   1. .\scripts\build_web.ps1          → produces dist/web
+#   2. netlify deploy --dir=dist/web --prod
+# Or drag-and-drop the contents of lite_convert/build/web in the Netlify UI.
+#
+# Note: Netlify build images do not include the Flutter SDK by default.
+# Prefer building locally / in CI, then publishing the static folder.
+
+[build]
+  publish = "dist/web"
+
+# SPA fallback for go_router deep links
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

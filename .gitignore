@@ -1,0 +1,39 @@
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local Flutter install / failed build noise
+.flutter_install.log
+.flutter_clone_*.txt
+.build_*.txt
+
+# Release output (rebuild with scripts/build_web.ps1)
+dist/
+
+# Claude Code / local tooling
+.claude/
+.claude-worktrees/
+
+# Accidental nested clones
+/Lite-Convert/
+/lite-convert-dev/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage/
+*.lcov
